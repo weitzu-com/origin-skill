@@ -1,0 +1,19 @@
+# 原点 Skill — Git 安全配置
+
+# ===== 用户数据（不入库）=====
+工作日志/
+
+# ===== Claude Code 内部文件 =====
+.claude/
+.claudian/
+
+# ===== Obsidian =====
+.obsidian/
+.DS_Store
+
+# ===== 敏感文件 =====
+*.env
+*.key
+*.pem
+credentials*
+secrets*
